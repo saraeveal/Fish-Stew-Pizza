@@ -130,4 +130,8 @@ footer{
     .vitrina{
         grid-template-columns: 1fr;
     }
+    header{
+        flex-direction: column;
+        gap: 15px;
+    }
 }
